@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phoebe Lai — Product Manager</title>
+    <meta name="description" content="賴司瑾 Phoebe Lai｜產品經理。同時負責 3+ 條產品線，近 10 年 SaaS 平台經驗，用 AI 交付又快又穩。" />
+    <meta property="og:title" content="Phoebe Lai — Product Manager" />
+    <meta property="og:description" content="Phoebe Lai, a product manager with ~10 years in SaaS, running 3+ product lines and shipping fast with AI." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#f6f3ef" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#262220" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/profile/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Lora:ital,wght@0,500;0,600;1,500&family=Noto+Serif+TC:wght@500;600;700&family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;600;700;800&display=swap" />
+    <script>
+      // 沒選過主題時先用專業風格墊在選擇窗後面；兩種風格都有深淺色，預設跟著系統，使用者切過才用記住的值
+      var t = 'pro';
+      var s = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      try {
+        var tv = localStorage.getItem('theme');
+        if (tv === 'personal' || tv === 'pro') t = tv;
+        var v = localStorage.getItem('scheme');
+        if (v === 'light' || v === 'dark') s = v;
+      } catch (e) {}
+      document.documentElement.dataset.theme = t;
+      document.documentElement.dataset.scheme = s;
+    </script>
+    <script type="module" crossorigin src="/profile/assets/index-DaC4g81u.js"></script>
+    <link rel="stylesheet" crossorigin href="/profile/assets/index-Bwv35VSk.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
