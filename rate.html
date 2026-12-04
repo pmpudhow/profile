@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>B2B 費率平台｜Phoebe Lai</title>
+    <meta name="description" content="Phoebe Lai 作品集：B2B 費率平台完整介紹。" />
+    <meta name="theme-color" content="#f6f3ef" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#262220" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/profile/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Lora:ital,wght@0,500;0,600;1,500&family=Noto+Serif+TC:wght@500;600;700&family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;600;700;800&display=swap" />
+    <script>
+      // 沒選過主題時先用專業風格墊在選擇窗後面；兩種風格都有深淺色，預設跟著系統，使用者切過才用記住的值
+      var t = 'pro';
+      var s = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      try {
+        var tv = localStorage.getItem('theme');
+        if (tv === 'personal' || tv === 'pro') t = tv;
+        var v = localStorage.getItem('scheme');
+        if (v === 'light' || v === 'dark') s = v;
+      } catch (e) {}
+      document.documentElement.dataset.theme = t;
+      document.documentElement.dataset.scheme = s;
+    </script>
+    <script type="module" crossorigin src="/profile/assets/rate-cg1VrkvU.js"></script>
+    <link rel="modulepreload" crossorigin href="/profile/assets/mocks-CgT4hWYf.js">
+    <link rel="stylesheet" crossorigin href="/profile/assets/mocks-DCEuNLfs.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
